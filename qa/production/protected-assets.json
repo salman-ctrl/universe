@@ -1,0 +1,92 @@
+[
+  {
+    "file": "assets/ainaya-01.jpeg",
+    "bytes": 58140,
+    "sha256": "00b95927290a9e13d07351c1abf7ed890f0154c6efdfd74efa5b499a4fd74613"
+  },
+  {
+    "file": "assets/ainaya-02.jpeg",
+    "bytes": 136520,
+    "sha256": "fcf1fff119cf6bc084b7b1d713e312fb99ab51be7c174427560f72f8e5a84171"
+  },
+  {
+    "file": "assets/ainaya-03.jpeg",
+    "bytes": 24851,
+    "sha256": "5a356cf613a6ab866e7a6cb630faf77db401bb942fa632c0ceb2969f67312788"
+  },
+  {
+    "file": "assets/ainaya-04.jpeg",
+    "bytes": 199073,
+    "sha256": "28addc0c0c0a0ff43648620f486f274c482a9413c7761ff49d69d3e6212096ce"
+  },
+  {
+    "file": "assets/ainaya-05.jpeg",
+    "bytes": 37493,
+    "sha256": "b24af784c617fba149da3bc9a8190f73472bba490dbf8e4e49fcdbbf38ff90c3"
+  },
+  {
+    "file": "assets/ainaya-06.jpeg",
+    "bytes": 236440,
+    "sha256": "ee48825f11e4046e409e47598b1c162b7df44a4a393d982d4533ac0017c666e4"
+  },
+  {
+    "file": "assets/ainaya-07.jpeg",
+    "bytes": 236440,
+    "sha256": "ee48825f11e4046e409e47598b1c162b7df44a4a393d982d4533ac0017c666e4"
+  },
+  {
+    "file": "assets/ainaya-08.jpeg",
+    "bytes": 236440,
+    "sha256": "ee48825f11e4046e409e47598b1c162b7df44a4a393d982d4533ac0017c666e4"
+  },
+  {
+    "file": "assets/environments/01-invitation-mobile.webp",
+    "bytes": 185794,
+    "sha256": "6582d59d091ba0ba692548518aee25accde160c858852db289f90b3e17b6a9b2"
+  },
+  {
+    "file": "assets/environments/01-invitation.webp",
+    "bytes": 271124,
+    "sha256": "07dfe3147947445afc4b598c6c90fa01aa3b5fe9a40adbbfdb6fc35b678015db"
+  },
+  {
+    "file": "assets/environments/02-enchanted-kingdom-mobile.webp",
+    "bytes": 263782,
+    "sha256": "938b6ab94b41460148e0b81c556e86ab11c7311a539f909778bf95518b16601e"
+  },
+  {
+    "file": "assets/environments/02-enchanted-kingdom.webp",
+    "bytes": 384116,
+    "sha256": "9758bd903b0d0d558f6971af6e82d2687d60667eaf23f84ce09f3b39d4ed241b"
+  },
+  {
+    "file": "assets/foregrounds/cherry-blossom.webp",
+    "bytes": 197852,
+    "sha256": "c173ccfea2b72b081ed0c9d16597f764dc7d51168622a38f56b77ce561db8636"
+  },
+  {
+    "file": "assets/foregrounds/fantasy-clouds.webp",
+    "bytes": 147736,
+    "sha256": "1be08c0a0ea309b8f4981bff3a3f89bf2cd0d53b83ddeefa0db03833b04b5f3a"
+  },
+  {
+    "file": "assets/foregrounds/rose-petal-vortex.webp",
+    "bytes": 431936,
+    "sha256": "9e60935da77e3f0a4f8d0640b0315e237a40a36552a18c8c29a69e7db707cdcb"
+  },
+  {
+    "file": "assets/objects/luxury-envelope.webp",
+    "bytes": 218116,
+    "sha256": "62ee3a0a881ea1721934a4f27597c2ecd5c4b3ba106d509800a661deefd3b335"
+  },
+  {
+    "file": "assets/objects/satin-heart-seal.webp",
+    "bytes": 121424,
+    "sha256": "51e38cce6e66e903934d058325e35a8b1fc1b5abb9b293bb9ed883d75c5328df"
+  },
+  {
+    "file": "assets/photograph.mp3",
+    "bytes": 4439636,
+    "sha256": "b4b3426c7926a8e9eef907dcefa3d12fe39c1c0f2b07001bdd180db5a65b2584"
+  }
+]

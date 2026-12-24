@@ -1,0 +1,9 @@
+from pathlib import Path
+p=Path('index.html');s=p.read_text(encoding='utf-8')
+s=s.replace('<svg viewBox="0 0 600 420" role="group" aria-label="Hubungkan dua belas bintang menjadi hati">','<svg viewBox="70 20 460 400" role="group" aria-label="Hubungkan dua belas bintang menjadi hati">')
+css='''
+.production-chapter .text-button{color:#8f4b70;border-bottom-color:#a56b8555;background:#fff0f655;font-size:11px;min-height:44px}#c7 .cosmic-heading{text-shadow:0 2px 15px #714679}.potion-label{color:#663a53;background:radial-gradient(ellipse,#fff0f68c,transparent 75%);padding:3px 0}.garden-counter{background:radial-gradient(ellipse,#fff0f68c,transparent 75%);padding:5px 10px}.garden-message{padding:8px 15px;background:radial-gradient(ellipse,#fff0f68c,transparent 75%)}
+@media(min-width:701px){#c10.production-chapter,#c10 .final-stage,#c10 .final-content{min-height:100svh}}
+@media(max-width:700px){#c4,#c6,#c7,#c8{min-height:max(100svh,820px)}#c4 .garden-field{inset:36% 3% 15%}.garden-complete .garden-heading .lead{opacity:0}#c4 .garden-completion{top:27%}.garden-complete .garden-counter{top:auto!important;bottom:16%}#c7 .p3-bg{object-position:100% 50%}#c7 .constellation-board{top:34%;height:46%}#c5 .arcade-copy{display:contents}#c5 .arcade-copy>.p3-head{order:0;width:100%}#c5 .claw-machine{order:1;width:min(100%,315px);margin:0 auto 40px}#c5 .collection-area{order:2;width:100%}#c5 .arcade-instructions{order:3;margin-top:0}#c5{min-height:1020px}#c5 .prize-collection{margin-top:0}#c8 .charge-tap{margin-top:6px}#c8 .treasure-heading .lead{font-size:10px}#c8 .treasure-heading h2{font-size:37px}#c8 .wish-reading{font-size:25px}.potion-reading{bottom:5%}.potion-reading p{font-size:24px}.potion-object.selected{top:28%}}
+'''
+s=s.replace('</style>',css+'</style>',1);p.write_text(s,encoding='utf-8')

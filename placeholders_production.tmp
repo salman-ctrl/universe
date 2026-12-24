@@ -1,0 +1,1 @@
+$$('.production-chapter .portrait-photo,.production-chapter .final-portrait img,.photo-focus .portrait-photo').forEach(img=>{img.addEventListener('error',()=>{img.style.visibility='hidden';img.parentElement.classList.add('photo-missing')});img.addEventListener('load',()=>{img.style.visibility='';img.parentElement.classList.remove('photo-missing')})});

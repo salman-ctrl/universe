@@ -1,0 +1,27 @@
+{
+  "V1_messages_and_3D_chapters_03_10": "source-identical",
+  "normal": {
+    "errors": [],
+    "opening": "completed naturally",
+    "audio": "playback/mute/volume checked",
+    "return_letter": "passed",
+    "replay": "passed",
+    "webgl": true
+  },
+  "reduced": {
+    "errors": [],
+    "opening": "completed naturally",
+    "audio": "playback/mute/volume checked",
+    "return_letter": "passed",
+    "replay": "passed",
+    "webgl": true
+  },
+  "no-webgl": {
+    "errors": [],
+    "opening": "completed naturally",
+    "audio": "playback/mute/volume checked",
+    "return_letter": "passed",
+    "replay": "passed",
+    "webgl": false
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "approved_opening_css_and_script": "unchanged",
+  "approved_personal_messages": "unchanged",
+  "touch": {
+    "errors": [],
+    "gallery_touch_drag": true,
+    "claw_touch_drag_no_scroll": true,
+    "constellation_touch_drag": true,
+    "hold_and_tap": true,
+    "letter_exact": true,
+    "webgl": true
+  },
+  "reduced": {
+    "errors": [],
+    "gallery_touch_drag": true,
+    "claw_touch_drag_no_scroll": true,
+    "constellation_touch_drag": true,
+    "hold_and_tap": true,
+    "letter_exact": true,
+    "webgl": true
+  },
+  "no-webgl": {
+    "errors": [],
+    "gallery_touch_drag": true,
+    "claw_touch_drag_no_scroll": true,
+    "constellation_touch_drag": true,
+    "hold_and_tap": true,
+    "letter_exact": true,
+    "webgl": false
+  },
+  "missing-assets": {
+    "errors": [],
+    "gallery_touch_drag": true,
+    "claw_touch_drag_no_scroll": true,
+    "constellation_touch_drag": true,
+    "hold_and_tap": true,
+    "letter_exact": true,
+    "webgl": true
+  }
+}

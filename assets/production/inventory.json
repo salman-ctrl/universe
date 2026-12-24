@@ -1,0 +1,227 @@
+[
+  {
+    "file": "assets/environments/03-portrait-garden-mobile.webp",
+    "bytes": 267890,
+    "sha256": "d811a10904d111f898abb5ebbbf9d73ecaa8de458078ef8970a82632263bb9f1"
+  },
+  {
+    "file": "assets/environments/03-portrait-garden.webp",
+    "bytes": 420754,
+    "sha256": "f0a4e192226e9b54e239021af53aa054785ade49c166f40ea8e3d7a1cb490884"
+  },
+  {
+    "file": "assets/environments/04-magical-flower-garden-mobile.webp",
+    "bytes": 353098,
+    "sha256": "e62225a7e00f7729221eb93665162620e7311f28c5b5285c614347872a803f32"
+  },
+  {
+    "file": "assets/environments/04-magical-flower-garden.webp",
+    "bytes": 571246,
+    "sha256": "72b9d1e9cdde1fd6cef240f80031ceb00270fb1068a6b0323aa6dcb897c9d06a"
+  },
+  {
+    "file": "assets/environments/05-pink-arcade-mobile.webp",
+    "bytes": 156890,
+    "sha256": "ed50876534d11e53b0044cbfcb7d2e1e0661fadfda008707515bb37fa43fcde7"
+  },
+  {
+    "file": "assets/environments/05-pink-arcade.webp",
+    "bytes": 251024,
+    "sha256": "0b66b0f7fca0b4c474e61ee9cda024ad52641ebe693cac7df7c287a2c7cbff21"
+  },
+  {
+    "file": "assets/environments/06-potion-room-mobile.webp",
+    "bytes": 255590,
+    "sha256": "5a7459da2d790a8c0d91827328fbc85c480f35c0af40e15cfff044a790ced058"
+  },
+  {
+    "file": "assets/environments/06-potion-room.webp",
+    "bytes": 395510,
+    "sha256": "27c946e962cb5735b440e44ba32f0cb632ecb644c1ef7f31d322881d42aebd78"
+  },
+  {
+    "file": "assets/environments/07-celestial-universe-mobile.webp",
+    "bytes": 134088,
+    "sha256": "754490405f4afe2c7a07c4e84047515ca53de621459d2aec40b0faae52c01d22"
+  },
+  {
+    "file": "assets/environments/07-celestial-universe.webp",
+    "bytes": 219708,
+    "sha256": "da6ae53d7d62d6603dfef7423b00196400cfbfb14b4b6c695caa6bd7b41d6bf9"
+  },
+  {
+    "file": "assets/environments/08-treasure-chamber-mobile.webp",
+    "bytes": 228448,
+    "sha256": "e9b527f73540abe0ca5e0ff8b224efd78cb129d904edfe741f753e746da23590"
+  },
+  {
+    "file": "assets/environments/08-treasure-chamber.webp",
+    "bytes": 380326,
+    "sha256": "4d4d313bd92c152080febaf86199d343ee4d3e458ac0e71fe8a0756a6e953196"
+  },
+  {
+    "file": "assets/environments/09-romantic-letter-mobile.webp",
+    "bytes": 117072,
+    "sha256": "2a3402a19b214049d930b1803166a05d11b41d9dbe630732aefbc149f48f8c94"
+  },
+  {
+    "file": "assets/environments/09-romantic-letter.webp",
+    "bytes": 179512,
+    "sha256": "f847f69b7566d0a23fd87d68d1f46cfdd885e22a09b701bc5f5c0601c72beb39"
+  },
+  {
+    "file": "assets/environments/10-kingdom-night-mobile.webp",
+    "bytes": 260810,
+    "sha256": "a9e4e34e8c024283ed0528abcf4276cc5efeeb98f4db7421b7a92193f4cba527"
+  },
+  {
+    "file": "assets/environments/10-kingdom-night.webp",
+    "bytes": 411032,
+    "sha256": "d72af1d42c9cafd672f6a79a2a7275a1963558ef1c0c3bc2977f7d3dc42df698"
+  },
+  {
+    "file": "assets/production/claw-cabinet.webp",
+    "bytes": 165960,
+    "sha256": "db0840e7ebb7a7235b9bb31a37c9f963eb45a19dac9c19a6e5184a2720eddb72"
+  },
+  {
+    "file": "assets/production/claw-head.webp",
+    "bytes": 125590,
+    "sha256": "52a9f57c63f0ab2d354824d2e2fff02c6ae658b577f12fbd95b7f33bf1e1a9e6"
+  },
+  {
+    "file": "assets/production/flowers-buds-1.webp",
+    "bytes": 38000,
+    "sha256": "e9bec050cf176a57383480a178d8ae087bdeb785f42ff0f32a9a483f4d9b88f1"
+  },
+  {
+    "file": "assets/production/flowers-buds-2.webp",
+    "bytes": 30816,
+    "sha256": "97534108f9515b2948ae3dc0d27a6b8516f5aab8512e48d66209ddb725f66095"
+  },
+  {
+    "file": "assets/production/flowers-buds-3.webp",
+    "bytes": 37154,
+    "sha256": "d256d390fc5fb6cc76e40276b68a72368befeaf00c4fe57258767e5972b928dc"
+  },
+  {
+    "file": "assets/production/flowers-buds-4.webp",
+    "bytes": 32600,
+    "sha256": "6c7d0ed13df5a50f26369684988ee142582bba894216a1eeb814eba1afafcc99"
+  },
+  {
+    "file": "assets/production/flowers-buds-5.webp",
+    "bytes": 35242,
+    "sha256": "f737d2c07a7411b63b4cf99f6fe285a53d025095905174f139a8f264feb32494"
+  },
+  {
+    "file": "assets/production/flowers-buds-6.webp",
+    "bytes": 34222,
+    "sha256": "e369525d90c12888f4bf6446ba53440a99fd3bcd8631257700f0b3cfdbc2892e"
+  },
+  {
+    "file": "assets/production/flowers-open-1.webp",
+    "bytes": 57632,
+    "sha256": "6052749a019e178e4713651cb8a2f2ca5fef7ab63449c991b181196dc0caa21e"
+  },
+  {
+    "file": "assets/production/flowers-open-2.webp",
+    "bytes": 53122,
+    "sha256": "29e5dc6d37a0de7aadc65ecc8deac76209ead0298f18e8a512722fd47f629c31"
+  },
+  {
+    "file": "assets/production/flowers-open-3.webp",
+    "bytes": 60864,
+    "sha256": "d89b482ab4331e6ad79475676f635cf55468da91e847cec0767db0fbd2816dcb"
+  },
+  {
+    "file": "assets/production/flowers-open-4.webp",
+    "bytes": 57328,
+    "sha256": "4446db73f4688d54a946f203eab25d646dedef9a727f7fb1aec3a4b35df80ad1"
+  },
+  {
+    "file": "assets/production/flowers-open-5.webp",
+    "bytes": 63824,
+    "sha256": "cd030a96e75df58605189390b7f0372e6a8ff86ed5b568468833ee0b262992f9"
+  },
+  {
+    "file": "assets/production/flowers-open-6.webp",
+    "bytes": 59446,
+    "sha256": "fbf166b9e92b5bba843757c76acf0c49a9c794e664ad3cecbc2408c849c3cd21"
+  },
+  {
+    "file": "assets/production/letter-paper.webp",
+    "bytes": 260980,
+    "sha256": "96a8f06ee8e754c7ee874032f7ad571813d4a241589cfd9465535be8bbb9a784"
+  },
+  {
+    "file": "assets/production/ornate-frame.webp",
+    "bytes": 284360,
+    "sha256": "2474f14793ba348a336d736ae5e41fcf661ee0cec24cc562bcf39a1d4aa52162"
+  },
+  {
+    "file": "assets/production/potion-1.webp",
+    "bytes": 61090,
+    "sha256": "edce31cc075174622c59e60dab787baface1eb31a70cb5d61c164ed816db406e"
+  },
+  {
+    "file": "assets/production/potion-2.webp",
+    "bytes": 57602,
+    "sha256": "51e3293190349375399f7be35abf82eabc3bdb4fb6c15949a76d243373a8b14f"
+  },
+  {
+    "file": "assets/production/potion-3.webp",
+    "bytes": 49086,
+    "sha256": "a8a109d75c65c26a8d86342188506fd4944c6612a6529adae141bb4eeb7722d9"
+  },
+  {
+    "file": "assets/production/potion-4.webp",
+    "bytes": 56006,
+    "sha256": "783cdc4feec567745f42c0ab554f9e53a5d627f40124f4bd05809c87a9abc01b"
+  },
+  {
+    "file": "assets/production/potion-5.webp",
+    "bytes": 66944,
+    "sha256": "290c0a63aaaffd5028f5be69b9e9b6ccced1e5f1eabd3c44f0cb1a5f7591cf17"
+  },
+  {
+    "file": "assets/production/potion-6.webp",
+    "bytes": 59780,
+    "sha256": "488dda83dc1f1a9a3d9df83d049afb05a3eac4a45b76b03be5bf36b23710a914"
+  },
+  {
+    "file": "assets/production/prize-1.webp",
+    "bytes": 72544,
+    "sha256": "30341cfee9e749157174630f558030159e149f2c7883c86aeedc48e10435cb7a"
+  },
+  {
+    "file": "assets/production/prize-2.webp",
+    "bytes": 82960,
+    "sha256": "f439747f4cddf6f9211bf30ee9f69fc8a34d5c727630692f3106f1bce5346ee6"
+  },
+  {
+    "file": "assets/production/prize-3.webp",
+    "bytes": 70904,
+    "sha256": "9daf7337b53d9a7d7b2e8871f12a5b96c530fdb2e1d6c86af1b630a4ff06fbcb"
+  },
+  {
+    "file": "assets/production/prize-4.webp",
+    "bytes": 64444,
+    "sha256": "97f798a86bad8d25accd3a22bc847ea98bf1c6bdde016faf89cceedec41ee626"
+  },
+  {
+    "file": "assets/production/prize-5.webp",
+    "bytes": 66590,
+    "sha256": "b8311bf471502adc06d41f7cd25ec7c71d4768ceb11ce0b52dd57ab7ef6a967a"
+  },
+  {
+    "file": "assets/production/prize-6.webp",
+    "bytes": 70550,
+    "sha256": "6a74a1aeb00557baa39bcbea78e439edc3fc9fede74779cc975c1838a85ac65a"
+  },
+  {
+    "file": "assets/production/treasure-chest.webp",
+    "bytes": 276318,
+    "sha256": "a5d65457327e671e065e24297b52bc2c4cf10b08b33cc4b72eaae34d7cbf0a03"
+  }
+]

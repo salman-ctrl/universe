@@ -1,0 +1,23 @@
+{
+  "1440": {
+    "errors": [],
+    "letter_camera_top": 85.15625,
+    "letter_exact": true,
+    "fresh_replay": true,
+    "screenshots": "initial and completed in directory"
+  },
+  "390": {
+    "errors": [],
+    "letter_camera_top": 85.5,
+    "letter_exact": true,
+    "fresh_replay": true,
+    "screenshots": "initial and completed in directory"
+  },
+  "375": {
+    "errors": [],
+    "letter_camera_top": 85.578125,
+    "letter_exact": true,
+    "fresh_replay": true,
+    "screenshots": "initial and completed in directory"
+  }
+}

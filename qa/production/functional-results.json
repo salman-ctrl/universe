@@ -1,0 +1,38 @@
+{
+  "390": {
+    "errors": [],
+    "portraits": 8,
+    "flowers": 12,
+    "prizes": 6,
+    "potions": 6,
+    "stars": 12,
+    "hold_resume": true,
+    "letter_exact": true,
+    "fireworks": true,
+    "replay": true
+  },
+  "375": {
+    "errors": [],
+    "portraits": 8,
+    "flowers": 12,
+    "prizes": 6,
+    "potions": 6,
+    "stars": 12,
+    "hold_resume": true,
+    "letter_exact": true,
+    "fireworks": true,
+    "replay": true
+  },
+  "1440": {
+    "errors": [],
+    "portraits": 8,
+    "flowers": 12,
+    "prizes": 6,
+    "potions": 6,
+    "stars": 12,
+    "hold_resume": true,
+    "letter_exact": true,
+    "fireworks": true,
+    "replay": true
+  }
+}

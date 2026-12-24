@@ -1,0 +1,16 @@
+{
+  "keyboard-context": {
+    "errors": [],
+    "keyboard_move_and_grab": "passed",
+    "tap_charge": "passed",
+    "fresh_replay": "passed",
+    "letter_exact": "passed"
+  },
+  "missing-photographs": {
+    "errors": [],
+    "keyboard_move_and_grab": "passed",
+    "tap_charge": "passed",
+    "fresh_replay": "passed",
+    "letter_exact": "passed"
+  }
+}
